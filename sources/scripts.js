@@ -1,13 +1,12 @@
     // ─── Config ──────────────────────────────────────────────────────────────
     const BG_MUSIC = 'audio/music/lofiabba.mp3'
-
-
+    
     const ADS = [
-      'sources/ads/felis gif.gif', 
-      'sources/ads/gif bday.gif',
-      'sources/ads/gif terrence.gif',
-      'sources/ads/Marmalade_Ad.gif',
-      'sources/ads/Lestats_Concert.gif',
+      { src: 'sources/ads/felis_album.gif', duration: 4300},
+      { src: 'sources/ads/gif bday.gif', duration: 4000},
+      { src: 'sources/ads/wanted_loop.gif', duration: 6500},
+      { src: 'sources/ads/Marmalade_Ad.gif', duration: 4000},
+      { src: 'sources/ads/Lestats_Concert.gif', duration: 4000},
     ]
     
     const CLOTHES = [
@@ -42,7 +41,7 @@
       { src: 'clothes/clown costume.png', type: 'misc'},
       { src: 'clothes/gun.png', type: 'misc'},
       { src: 'clothes/long coat.png', type: 'misc'},
-      { src: 'clothes/pink wig.png', type: 'misc'},
+      { src: 'clothes/wig fix.png', type: 'misc'},
       { src: 'clothes/star shirt.png', type: 'top'},
       { src: 'clothes/tights long.png', type: 'bottom'},
       { src: 'clothes/wolf_chest.png', type: 'misc'},
@@ -53,25 +52,28 @@
       { src: 'clothes/wolf_tail.png', type: 'misc'},
       { src: 'clothes/wolf_tshirt.png', type: 'top'},
       { src: 'clothes/wolf_underwear.png', type: 'bottom'},
+      { src: 'clothes/Abba_tshirt.png', type: 'top'},
+      { src: 'clothes/Metal_armband_R.png', type: 'misc'},
+      { src: 'clothes/Metal_armband_L.png', type: 'misc'},
 
     ];
 
-       const SOUNDS = [
-      'audio/sounds/yass1.mp3',
-      'audio/sounds/socool.mp3',
-      'audio/sounds/slay.mp3',
-      'audio/sounds/preyin.mp3',
-      'audio/sounds/khoukhyeating.mp3',
-      'audio/sounds/glothnothing.mp3',
-      'audio/sounds/ghamazing.mp3',
-      'audio/sounds/ghamao.mp3',
-      'audio/sounds/flat.mp3',
-      'audio/sounds/fidia.mp3',
-      'audio/sounds/erseljealous.mp3',
-      'audio/sounds/dayslay.mp3',
-      'audio/sounds/casslook.mp3',
-      'audio/sounds/awesome.mp3',
-      'audio/sounds/anthonylove.mp3',
+       const VOICELINES = [
+      'audio/voicelines/yass1.mp3',
+      'audio/voicelines/socool.mp3',
+      'audio/voicelines/slay.mp3',
+      'audio/voicelines/preyin.mp3',
+      'audio/voicelines/khoukhyeating.mp3',
+      'audio/voicelines/glothnothing.mp3',
+      'audio/voicelines/ghamazing.mp3',
+      'audio/voicelines/ghamao.mp3',
+      'audio/voicelines/flat.mp3',
+      'audio/voicelines/fidia.mp3',
+      'audio/voicelines/erseljealous.mp3',
+      'audio/voicelines/dayslay.mp3',
+      'audio/voicelines/casslook.mp3',
+      'audio/voicelines/awesome.mp3',
+      'audio/voicelines/anthonylove.mp3',
     ];
 
     const CHARACTER_WIDTH  = 398; // px – stage width  (image is scaled to this)
@@ -255,7 +257,7 @@
 
     // ── Wear a random outfit (YOLO SWAG button) ───────────────────────────────────────────────────
     function randomOutfit() {
-      resetDress();
+      resetDress(false);
 
       let topPool = CLOTHES.filter(c => c.type === 'top');
       let bottomPool = CLOTHES.filter(c => c.type === 'bottom');
@@ -281,7 +283,7 @@
     let currentAudio = null;
     let soundPool = [];
     function playRandomSound() {
-      if (soundPool.length === 0) soundPool = [...SOUNDS];
+      if (soundPool.length === 0) soundPool = [...VOICELINES];
       const index = Math.floor(Math.random() * soundPool.length);
       const src = soundPool.splice(index, 1)[0];
       if (currentAudio) {
@@ -315,13 +317,25 @@
     // ── Ad GIF rotator ──────────────────────────────────────────────────────────
     (function rotateAds() {
       const adEl = document.getElementById('ad_gif');
-      if (!adEl) return;
+      if (!adEl || ADS.length === 0) return;
+
       let index = 0;
-      adEl.src = ADS[index];
-      setInterval(() => {
-        index = (index + 1) % ADS.length;
-        adEl.src = ADS[index];
-      }, 5000);
+      let timerId = null;
+
+      function showNextAd() {
+        const currentAd = ADS[index];
+
+        // Setting src restarts the GIF animation from frame 1
+        adEl.src = '';
+        adEl.src = currentAd.src;
+
+        timerId = setTimeout(() => {
+          index = (index + 1) % ADS.length;
+          showNextAd();
+        }, currentAd.duration);
+      }
+
+      showNextAd();
     })();
 
     // ── Disappear Splash screen ──────────────────────────────────────────────────────────
@@ -331,8 +345,14 @@
     }
 
     // ── Reset ─────────────────────────────────────────────────────────────────
-    function resetDress() {
+    function resetDress(eekBool) {
       stage.querySelectorAll('.worn-item').forEach(el => el.remove());
+      let eek = new Audio('audio/sounds/eek_2.mp3');
+      if(eekBool){
+        currentAudio.pause();
+        eek.volume = 0.45;
+        eek.play();
+      }
     }
 
     // ── Remove the last worn item ─────────────────────────────────────────────────────────────────
