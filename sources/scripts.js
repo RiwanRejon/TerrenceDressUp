@@ -3,10 +3,12 @@
     
     const ADS = [
       { src: 'sources/ads/felis_album.gif', duration: 4300},
-      { src: 'sources/ads/gif bday.gif', duration: 4000},
       { src: 'sources/ads/wanted_loop.gif', duration: 6500},
+      { src: 'sources/ads/gif bday.gif', duration: 4000},
+      { src: 'sources/ads/aquaman.gif', duration: 3470},
       { src: 'sources/ads/Marmalade_Ad.gif', duration: 4000},
       { src: 'sources/ads/Lestats_Concert.gif', duration: 4000},
+
     ]
     
     const CLOTHES = [
