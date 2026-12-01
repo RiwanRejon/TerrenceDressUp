@@ -88,6 +88,8 @@
       'audio/voicelines/awesome.mp3',
       'audio/voicelines/anthonylove.mp3',
     ];
+    
+    var voiceIsOn = true;
 
     const CHARACTER_WIDTH  = 398; // px – stage width  (image is scaled to this)
     const CHARACTER_HEIGHT = 810; // px – stage height
@@ -293,19 +295,22 @@
     }
 
     // ── Play a random sound ───────────────────────────────────────────────────
-    let currentAudio = null;
+    let voiceSound = null;
     let soundPool = [];
     function playRandomSound() {
       if (soundPool.length === 0) soundPool = [...VOICELINES];
       const index = Math.floor(Math.random() * soundPool.length);
       const src = soundPool.splice(index, 1)[0];
-      if (currentAudio) {
-        currentAudio.pause();
-        currentAudio.currentTime = 0;
+      if (voiceSound) {
+        voiceSound.pause();
+        voiceSound.currentTime = 0;
       }
-      currentAudio = new Audio(src);
-      currentAudio.volume = 0.45;
-      currentAudio.play();
+      voiceSound = new Audio(src);
+      voiceSound.volume = 0.45;
+      if(voiceIsOn) {
+        voiceSound.play();
+      }
+      
     }
 
     // ── Background music ──────────────────────────────────────────────────────
@@ -327,6 +332,37 @@
         // bgmBtn.textContent = '\uD83D\uDD07';
       }
     }
+
+    // Toggle voice lines
+    function voiceToggle(){
+      if(voiceIsOn){
+        if(voiceSound) {
+          voiceSound.pause();
+        }
+        document.getElementById('terry-gag').style.display = "block";
+        document.getElementById('SkaseBtn').textContent = 'Mila Bottom';
+        voiceIsOn = false;
+
+        //Sad meow meow
+        let meowSound = new Audio('audio/sounds/sad-meow.mp3');
+        meowSound.volume = 0.45;
+        bgMusic.pause();
+        meowSound.play();
+        document.body.classList.add('grayed');
+        waitMeow = setTimeout(() => {
+          bgMusic.play();
+          document.body.classList.remove('grayed');
+        }, 5500);
+        
+      } else {
+        document.getElementById('terry-gag').style.display = "none";
+        document.getElementById('SkaseBtn').textContent = 'Skase Bottom';
+        voiceIsOn = true;
+      }
+    }
+
+
+
     // ── Ad GIF rotator ──────────────────────────────────────────────────────────
     (function rotateAds() {
       const adEl = document.getElementById('ad_gif');
@@ -362,7 +398,7 @@
       stage.querySelectorAll('.worn-item').forEach(el => el.remove());
       let eek = new Audio('audio/sounds/eek_2.mp3');
       if(eekBool){
-        currentAudio.pause();
+        voiceSound.pause();
         eek.volume = 0.45;
         eek.play();
       }

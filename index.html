@@ -32,8 +32,9 @@
 
     <!-- Centre: character stage -->
     <div id="stage">
-      <img id="terry-bg" src="./backgrounds/empty.png" />
+      <img id="terry-bg" class="fullstage-img " src="./backgrounds/empty.png" />
       <img id="terrence" src="./sources/terrence.png" alt="Terrence" draggable="false" />
+      <img id="terry-gag" class="fullstage-img " src="./sources/skase.png" alt="Terrence's gag" draggable="false" />
     </div>
 
     <!-- Right: ads, buttons and BGs -->
@@ -45,6 +46,7 @@
         <button id="undoBtn" class="coolbtn" onclick="undoLast()">Undo (ctrl+Z)</button>
         <button id="bgmBtn" class="coolbtn" onclick="bgmToggle()">Mute music</button>
         <button id="exportBtn" class="coolbtn">Export Terry</button>
+        <button id="SkaseBtn" class="coolbtn" onclick="voiceToggle()">Skase Bottom</button>
       </div>
       
       <!-- Backgrounds buttons -->

@@ -4,6 +4,8 @@
       padding: 0;
     }
 
+    
+
     body {
       background: linear-gradient(135deg, #ffe0f0 0%, #ffd6f6 50%, #d6eaff 100%);
       min-height: 100vh;
@@ -13,6 +15,12 @@
       align-items: center;
       overflow-x: hidden;
       overflow-y: hidden;
+      transition: all 3.5s;
+    }
+
+    body.grayed {
+      filter: grayscale(1);
+      background: gray;
     }
 
     h1 {
@@ -234,7 +242,7 @@
       border-radius: 24px;
     }
 
-    #terry-bg {
+    .fullstage-img {
       position: absolute;
       top: 0; left: 0;
       width: 100%; height: 100%;
@@ -242,6 +250,10 @@
       pointer-events: none;
       user-select: none;
       border-radius: 24px;
+    }
+
+    #terry-gag {
+      display: none;
     }
 
     /* clothes overlaid on the character */
