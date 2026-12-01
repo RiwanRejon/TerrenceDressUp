@@ -2,12 +2,19 @@
     const BG_MUSIC = 'audio/music/lofiabba.mp3'
     
     const ADS = [
-      { src: 'sources/ads/felis_album.gif', duration: 4300},
-      { src: 'sources/ads/wanted_loop.gif', duration: 6500},
-      { src: 'sources/ads/gif bday.gif', duration: 4000},
-      { src: 'sources/ads/aquaman.gif', duration: 3470},
-      { src: 'sources/ads/Marmalade_Ad.gif', duration: 4000},
-      { src: 'sources/ads/Lestats_Concert.gif', duration: 4000},
+      { src: 'ads/felis_album.gif', duration: 4300},
+      { src: 'ads/wanted_loop.gif', duration: 6500},
+      { src: 'ads/gif bday.gif', duration: 4000},
+      { src: 'ads/aquaman.gif', duration: 3470},
+      { src: 'ads/Marmalade_Ad.gif', duration: 4000},
+      { src: 'ads/Lestats_Concert.gif', duration: 4000},
+      { src: 'ads/doink.gif', duration: 4500},
+      { src: 'ads/felis_tour.gif', duration: 4500},
+      { src: 'ads/france.gif', duration: 5700},
+      { src: 'ads/hella_badid ad.gif', duration: 4500},
+      { src: 'ads/maliboobs.gif', duration: 4500},
+      { src: 'ads/peanut.gif', duration: 4500},
+      { src: 'ads/xanax.gif', duration: 4500},
 
     ]
     
@@ -57,6 +64,10 @@
       { src: 'clothes/Abba_tshirt.png', type: 'top'},
       { src: 'clothes/Metal_armband_R.png', type: 'misc'},
       { src: 'clothes/Metal_armband_L.png', type: 'misc'},
+      { src: 'clothes/floral pareo.png', type: 'bottom'},
+      { src: 'clothes/glitter sandals.png', type: 'shoes'},
+      { src: 'clothes/heart sunglasses.png', type: 'misc'},
+      { src: 'clothes/simple crop top.png', type: 'top'},
 
     ];
 

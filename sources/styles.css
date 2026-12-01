@@ -204,6 +204,9 @@
       border: 3px solid #b8d8ff;
       box-shadow: 0 6px 28px rgba(100,160,255,0.18);
       overflow: visible;
+      background-image: url("../backgrounds/beach.jpg");
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
     }
 
     #stage.drag-over {
@@ -216,10 +219,23 @@
       display: block;
       width: 100%;
       height: 100%;
+      z-index: 1;
       /* size is set by JS once image loads */
       user-select: none;
       pointer-events: none;
-      border-radius: 20px;
+      
+    }
+
+    #terry-bg {
+      position: absolute;
+      z-index: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      /* size is set by JS once image loads */
+      user-select: none;
+      pointer-events: none;
+      
     }
 
     /* clothes overlaid on the character */
