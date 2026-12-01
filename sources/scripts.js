@@ -384,6 +384,20 @@
       }
     });
     
+    // Change Backgroun
+
+    function changeBG(bgsrc) {
+      //change bg
+      document.getElementById('terry-bg').src = "./backgrounds/" + bgsrc;
+    }
+
+          //change active btn
+      document.querySelectorAll('.bg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.bg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
 
 //========================= Export Image Script ======================
 
