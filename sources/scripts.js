@@ -90,6 +90,7 @@
     ];
     
     var voiceIsOn = true;
+    var musicIsOn = true;
 
     const CHARACTER_WIDTH  = 398; // px – stage width  (image is scaled to this)
     const CHARACTER_HEIGHT = 810; // px – stage height
@@ -322,17 +323,21 @@
     // BGM STOP
     function bgmToggle() {
       if (bgMusic.paused) {
+        musicIsOn = true;
         bgMusic.play();
         bgmBtn.textContent = 'Mute Music';
         // bgmBtn.textContent = '\uD83D\uDD0A';
         
       } else {
+        musicIsOn = false;
         bgMusic.pause();
         bgmBtn.textContent = 'Play Music';
         // bgmBtn.textContent = '\uD83D\uDD07';
       }
     }
 
+    let meowSound = new Audio('audio/sounds/sad-meow.mp3');
+    let yahooSound = new Audio('audio/sounds/yahoo1.mp3');
     // Toggle voice lines
     function voiceToggle(){
       if(voiceIsOn){
@@ -344,17 +349,26 @@
         voiceIsOn = false;
 
         //Sad meow meow
-        let meowSound = new Audio('audio/sounds/sad-meow.mp3');
         meowSound.volume = 0.45;
-        bgMusic.pause();
+        if(musicIsOn){bgMusic.pause();}
+        if (meowSound) {
+          meowSound.pause();
+          meowSound.currentTime = 0;
+        }
         meowSound.play();
         document.body.classList.add('grayed');
         waitMeow = setTimeout(() => {
-          bgMusic.play();
+          if(musicIsOn){bgMusic.play();}
           document.body.classList.remove('grayed');
         }, 5500);
         
       } else {
+        if (yahooSound) {
+          yahooSound.pause();
+          yahooSound.currentTime = 0;
+        }
+        yahooSound.volume = 1;
+        yahooSound.play();
         document.getElementById('terry-gag').style.display = "none";
         document.getElementById('SkaseBtn').textContent = 'Skase Bottom';
         voiceIsOn = true;
