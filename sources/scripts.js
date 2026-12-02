@@ -77,13 +77,14 @@
       { src: 'clothes/Hair pink.PNG', type: 'face', label: ''},
       { src: 'clothes/Hair purple.PNG', type: 'face', label: ''},
       { src: 'clothes/Hair red.PNG', type: 'face', label: ''},
-      { src: 'clothes/Crying mascara.PNG', type: 'face', label: 'mascara'},
-      { src: 'clothes/Eyes meth.PNG', type: 'face', label: 'meth eyes'},
-      { src: 'clothes/Eyes reptilian.PNG', type: 'face', label: 'reptilian'},
-      { src: 'clothes/Fangs.PNG', type: 'face', label: 'fangs'},
-      { src: 'clothes/Glam makeup.PNG', type: 'face', label: 'glam'},
       { src: 'clothes/heart sunglasses.png', type: 'face', label: 'sunglasses'},
-      { src: 'clothes/blood.PNG', type: 'face', label: 'wtf?!'},
+      { src: 'clothes/Eyes reptilian.PNG', type: 'face', label: 'reptile eyes'},
+      { src: 'clothes/Eyes meth.PNG', type: 'face', label: 'meth eyes'},
+      { src: 'clothes/Crying mascara.PNG', type: 'face', label: 'mascara'},
+      { src: 'clothes/Glam makeup.PNG', type: 'face', label: 'glam m.u'},
+      { src: 'clothes/blood.PNG', type: 'face', label: 'wtf?! m.u'},
+      { src: 'clothes/Fangs.PNG', type: 'face', label: 'fangs'},
+      
 
       // ── Misc ──
       { src: 'clothes/hotdog costume.png', type: 'misc', label: ''},

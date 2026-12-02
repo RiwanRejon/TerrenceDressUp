@@ -239,7 +239,6 @@
       border: 3px solid #b8d8ff;
       box-shadow: 0 6px 28px rgba(100,160,255,0.18);
       overflow: visible;
-      align-self: center;
     }
 
     #stage.drag-over {
