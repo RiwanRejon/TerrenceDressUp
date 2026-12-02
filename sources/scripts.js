@@ -55,6 +55,7 @@
       { src: 'clothes/wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
       { src: 'clothes/Maid skirt.PNG', type: 'bottom', label: 'maid'},
       { src: 'clothes/floral pareo.png', type: 'bottom', label: 'floral pareo'},
+      { src: 'clothes/Widow pants.png', type: 'bottom', label: 'wm pants'},
 
       // ── Shoes ──
       { src: 'clothes/pointed boots.png', type: 'shoes', label: 'pointed'},
@@ -91,6 +92,9 @@
       { src: 'clothes/clown costume.png', type: 'misc', label: ''},
       { src: 'clothes/long coat.png', type: 'misc', label: ''},
       { src: 'clothes/jumpsuit & fishnets.png', type: 'misc', label: ''},
+      { src: 'clothes/Widow skin.png', type: 'misc', label: ''},
+      { src: 'clothes/Widow bodysuit.png', type: 'misc', label: 'wm body'},
+      { src: 'clothes/Widow armor.png', type: 'misc', label: 'wm armor'},
       { src: 'clothes/tassel bag.png', type: 'misc', label: 'tassel bag'},
       { src: 'clothes/bag with dog.png', type: 'misc', label: 'doggy bag'},
       { src: 'clothes/gun.png', type: 'misc', label: 'gun'},
