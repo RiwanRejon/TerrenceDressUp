@@ -19,6 +19,7 @@
     ]
     
     const CLOTHES = [
+      // ── Tops ──
       { src: 'clothes/shirt and vest.png', type: 'top', label: 'vest'},
       { src: 'clothes/shirt and vest 2.png', type: 'top', label: 'vest 2'},
       { src: 'clothes/tshirt 1.png', type: 'top', label: 'tshirt 1'},
@@ -33,6 +34,12 @@
       { src: 'clothes/wolf_tshirt.png', type: 'top', label: 'wolf'},
       { src: 'clothes/Abba_tshirt.png', type: 'top', label: 'abba'},
       { src: 'clothes/simple crop top.png', type: 'top', label: 'crop top'},
+      { src: 'clothes/Maid top.PNG', type: 'top', label: ''},
+      { src: 'clothes/red bow shirt.png', type: 'top', label: ''},
+      { src: 'clothes/shirt + corset.png', type: 'top', label: ''},
+      { src: 'clothes/sleeveless turtleneck black.png', type: 'top', label: ''},
+      { src: 'clothes/sleeveless turtleneck green.png', type: 'top', label: ''},
+      { src: 'clothes/sleeveless turtleneck white.png', type: 'top', label: ''},
 
       // ── Bottoms ──
       { src: 'clothes/Blue trousers.png', type: 'bottom', label: 'blue'},
@@ -46,6 +53,7 @@
       { src: 'clothes/tights long.png', type: 'bottom', label: 'tights long'},
       { src: 'clothes/wolf_pants.png', type: 'bottom', label: 'wolf pants'},
       { src: 'clothes/wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
+      { src: 'clothes/Maid skirt.PNG', type: 'bottom', label: 'maid'},
       { src: 'clothes/floral pareo.png', type: 'bottom', label: 'floral pareo'},
 
       // ── Shoes ──
@@ -58,22 +66,49 @@
       { src: 'clothes/pink slippers.png', type: 'shoes', label: 'pink '},
       { src: 'clothes/wolf_shoes.png', type: 'shoes', label: 'wolf'},
       { src: 'clothes/glitter sandals.png', type: 'shoes', label: 'glitter'},
+      { src: 'clothes/thigh-high boots.png', type: 'shoes', label: 'thigh high'},
+      { src: 'clothes/Maid stockings.PNG', type: 'shoes', label: 'stockings'},
+
+      // ── Face ──
+      { src: 'clothes/wig fix.png', type: 'face', label: ''},
+      { src: 'clothes/Hair black.PNG', type: 'face', label: ''},
+      { src: 'clothes/Hair blue.PNG', type: 'face', label: ''},
+      { src: 'clothes/Hair green.PNG', type: 'face', label: ''},
+      { src: 'clothes/Hair pink.PNG', type: 'face', label: ''},
+      { src: 'clothes/Hair purple.PNG', type: 'face', label: ''},
+      { src: 'clothes/Hair red.PNG', type: 'face', label: ''},
+      { src: 'clothes/Crying mascara.PNG', type: 'face', label: 'mascara'},
+      { src: 'clothes/Eyes meth.PNG', type: 'face', label: 'meth eyes'},
+      { src: 'clothes/Eyes reptilian.PNG', type: 'face', label: 'reptilian'},
+      { src: 'clothes/Fangs.PNG', type: 'face', label: 'fangs'},
+      { src: 'clothes/Glam makeup.PNG', type: 'face', label: 'glam'},
+      { src: 'clothes/heart sunglasses.png', type: 'face', label: 'sunglasses'},
+      { src: 'clothes/blood.PNG', type: 'face', label: 'wtf?!'},
 
       // ── Misc ──
       { src: 'clothes/hotdog costume.png', type: 'misc', label: ''},
       { src: 'clothes/clown costume.png', type: 'misc', label: ''},
       { src: 'clothes/long coat.png', type: 'misc', label: ''},
+      { src: 'clothes/jumpsuit & fishnets.png', type: 'misc', label: ''},
       { src: 'clothes/tassel bag.png', type: 'misc', label: 'tassel bag'},
       { src: 'clothes/bag with dog.png', type: 'misc', label: 'doggy bag'},
       { src: 'clothes/gun.png', type: 'misc', label: 'gun'},
-      { src: 'clothes/wig fix.png', type: 'misc', label: 'pinky'},
       { src: 'clothes/wolf_chest.png', type: 'misc', label: 'wolf chest'},
       { src: 'clothes/wolf_hands.png', type: 'misc', label: 'wolf hands'},
       { src: 'clothes/wolf_mask.png', type: 'misc', label: 'wolf mask'},
       { src: 'clothes/wolf_tail.png', type: 'misc', label: 'wolf tail'},
       { src: 'clothes/Metal_armband_R.png', type: 'misc', label: 'armband r'},
       { src: 'clothes/Metal_armband_L.png', type: 'misc', label: 'armband l'},
-      { src: 'clothes/heart sunglasses.png', type: 'misc', label: 'sunglasses'},
+      { src: 'clothes/boa.png', type: 'misc', label: 'boa'},
+      { src: 'clothes/necklaces.png', type: 'misc', label: 'necklaces'},
+      { src: 'clothes/sequin necklace.png', type: 'misc', label: 'sequin neckl'},
+      { src: 'clothes/gold chain.png', type: 'misc', label: 'gold chain'},
+      { src: 'clothes/crystal charm.png', type: 'misc', label: 'crytal neckl'},
+
+
+
+
+
     ];
 
        const VOICELINES = [

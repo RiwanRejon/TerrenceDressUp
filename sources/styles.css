@@ -166,6 +166,11 @@
       display: grid;
       grid-template-columns: repeat(3, 110px);
       gap: 14px;
+      max-height: 687px;
+      overflow-y: scroll;
+      padding: 10px;
+      scrollbar-color: #c040a0 #f9d6f4;
+      scrollbar-width: thin;
     }
 
     .clothes-item {
@@ -234,6 +239,7 @@
       border: 3px solid #b8d8ff;
       box-shadow: 0 6px 28px rgba(100,160,255,0.18);
       overflow: visible;
+      align-self: center;
     }
 
     #stage.drag-over {
