@@ -34,12 +34,12 @@
       { src: 'clothes/wolf_tshirt.png', type: 'top', label: 'wolf'},
       { src: 'clothes/Abba_tshirt.png', type: 'top', label: 'abba'},
       { src: 'clothes/simple crop top.png', type: 'top', label: 'crop top'},
-      { src: 'clothes/Maid top.PNG', type: 'top', label: ''},
-      { src: 'clothes/red bow shirt.png', type: 'top', label: ''},
-      { src: 'clothes/shirt + corset.png', type: 'top', label: ''},
-      { src: 'clothes/sleeveless turtleneck black.png', type: 'top', label: ''},
-      { src: 'clothes/sleeveless turtleneck green.png', type: 'top', label: ''},
-      { src: 'clothes/sleeveless turtleneck white.png', type: 'top', label: ''},
+      { src: 'clothes/Maid top.PNG', type: 'top', label: 'maid'},
+      { src: 'clothes/red bow shirt.png', type: 'top', label: 'red bow'},
+      { src: 'clothes/shirt + corset.png', type: 'top', label: 'corset'},
+      { src: 'clothes/sleeveless turtleneck black.png', type: 'top', label: 'ttneck'},
+      { src: 'clothes/sleeveless turtleneck green.png', type: 'top', label: 'ttneck'},
+      { src: 'clothes/sleeveless turtleneck white.png', type: 'top', label: 'ttneck'},
 
       // ── Bottoms ──
       { src: 'clothes/Blue trousers.png', type: 'bottom', label: 'blue'},
@@ -105,11 +105,7 @@
       { src: 'clothes/sequin necklace.png', type: 'misc', label: 'sequin neckl'},
       { src: 'clothes/gold chain.png', type: 'misc', label: 'gold chain'},
       { src: 'clothes/crystal charm.png', type: 'misc', label: 'crytal neckl'},
-
-
-
-
-
+      { src: 'clothes/fire.png', type: 'misc', label: 'fotiaaaa'},
     ];
 
        const VOICELINES = [
@@ -134,7 +130,7 @@
     var musicIsOn = true;
 
     const CHARACTER_WIDTH  = 398; // px – stage width  (image is scaled to this)
-    const CHARACTER_HEIGHT = 810; // px – stage height
+    const CHARACTER_HEIGHT = 804; // px – stage height
 
     // ─── Elements ────────────────────────────────────────────────────────────
     const stage       = document.getElementById('stage');
