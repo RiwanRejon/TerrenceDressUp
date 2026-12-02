@@ -317,6 +317,7 @@
       let topPool = CLOTHES.filter(c => c.type === 'top');
       let bottomPool = CLOTHES.filter(c => c.type === 'bottom');
       let shoesPool = CLOTHES.filter(c => c.type === 'shoes');
+      let facePool = CLOTHES.filter(c => c.type === 'face');
 
       //wear random shoes
       const shoesIndex = Math.floor(Math.random() * shoesPool.length);
@@ -329,6 +330,10 @@
       //wear a random top
       const topIndex = Math.floor(Math.random() * topPool.length);
       wearCloth(topPool[topIndex].src, false);
+
+      //wear a random "face"
+      const faceIndex = Math.floor(Math.random() * facePool.length);
+      wearCloth(facePool[faceIndex].src, false);
 
       playRandomSound();
 
