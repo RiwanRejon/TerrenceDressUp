@@ -19,56 +19,61 @@
     ]
     
     const CLOTHES = [
-      { src: 'clothes/Blue trousers.png', type: 'bottom'},
-      { src: 'clothes/shirt and vest.png', type: 'top'},
-      { src: 'clothes/pointed boots.png', type: 'shoes'},
-      { src: 'clothes/tshirt 1.png', type: 'top'},
-      { src: 'clothes/tshirt 2.png', type: 'top'},
-      { src: 'clothes/disco pants.png', type: 'bottom'},
-      { src: 'clothes/hotdog costume.png', type: 'misc'},
-      { src: 'clothes/lesbian shorts.png', type: 'bottom'},
-      { src: 'clothes/sunset shirt.png', type: 'top'},
-      { src: 'clothes/chunky boots.png', type: 'shoes'},
-      { src: 'clothes/glass shirt.png', type: 'top'},
-      { src: 'clothes/jeans 1.png', type: 'bottom'},
-      { src: 'clothes/jeans 2.png', type: 'bottom'},
-      { src: 'clothes/little tights.png', type: 'bottom'},
-      { src: 'clothes/shirt and vest 2.png', type: 'top'},
-      { src: 'clothes/simple tank top.png', type: 'top'},
-      { src: 'clothes/texnoupoli tshirt.png', type: 'top'},
-      { src: 'clothes/jacket shirt combo.png', type: 'top'},
-      { src: 'clothes/mini babybell underwear.png', type: 'bottom'},
-      { src: 'clothes/sandals.png', type: 'shoes'},
-      { src: 'clothes/short shorts 1.png', type: 'bottom'},
-      { src: 'clothes/sneakers 1.png', type: 'shoes'},
-      { src: 'clothes/sneakers 2.png', type: 'shoes'},
-      { src: 'clothes/boots with golden accents.png', type: 'shoes'},
-      { src: 'clothes/pink slippers.png', type: 'shoes'},
-      { src: 'clothes/tassel bag.png', type: 'misc'},
-      { src: 'clothes/miami bejeweled tshirt.png', type: 'top'},
-      { src: 'clothes/bag with dog.png', type: 'misc'},
-      { src: 'clothes/clown costume.png', type: 'misc'},
-      { src: 'clothes/gun.png', type: 'misc'},
-      { src: 'clothes/long coat.png', type: 'misc'},
-      { src: 'clothes/wig fix.png', type: 'misc'},
-      { src: 'clothes/star shirt.png', type: 'top'},
-      { src: 'clothes/tights long.png', type: 'bottom'},
-      { src: 'clothes/wolf_chest.png', type: 'misc'},
-      { src: 'clothes/wolf_hands.png', type: 'misc'},
-      { src: 'clothes/wolf_mask.png', type: 'misc'},
-      { src: 'clothes/wolf_pants.png', type: 'bottom'},
-      { src: 'clothes/wolf_shoes.png', type: 'shoes'},
-      { src: 'clothes/wolf_tail.png', type: 'misc'},
-      { src: 'clothes/wolf_tshirt.png', type: 'top'},
-      { src: 'clothes/wolf_underwear.png', type: 'bottom'},
-      { src: 'clothes/Abba_tshirt.png', type: 'top'},
-      { src: 'clothes/Metal_armband_R.png', type: 'misc'},
-      { src: 'clothes/Metal_armband_L.png', type: 'misc'},
-      { src: 'clothes/floral pareo.png', type: 'bottom'},
-      { src: 'clothes/glitter sandals.png', type: 'shoes'},
-      { src: 'clothes/heart sunglasses.png', type: 'misc'},
-      { src: 'clothes/simple crop top.png', type: 'top'},
+      { src: 'clothes/shirt and vest.png', type: 'top', label: 'vest'},
+      { src: 'clothes/shirt and vest 2.png', type: 'top', label: 'vest 2'},
+      { src: 'clothes/tshirt 1.png', type: 'top', label: 'tshirt 1'},
+      { src: 'clothes/tshirt 2.png', type: 'top', label: 'tshirt 2'},
+      { src: 'clothes/sunset shirt.png', type: 'top', label: 'sunset'},
+      { src: 'clothes/glass shirt.png', type: 'top', label: 'glass'},
+      { src: 'clothes/simple tank top.png', type: 'top', label: 'simple tank'},
+      { src: 'clothes/texnoupoli tshirt.png', type: 'top', label: 'texnoupoli'},
+      { src: 'clothes/jacket shirt combo.png', type: 'top', label: 'jacket'},
+      { src: 'clothes/miami bejeweled tshirt.png', type: 'top', label: 'miami'},
+      { src: 'clothes/star shirt.png', type: 'top', label: 'star'},
+      { src: 'clothes/wolf_tshirt.png', type: 'top', label: 'wolf'},
+      { src: 'clothes/Abba_tshirt.png', type: 'top', label: 'abba'},
+      { src: 'clothes/simple crop top.png', type: 'top', label: 'crop top'},
 
+      // ── Bottoms ──
+      { src: 'clothes/Blue trousers.png', type: 'bottom', label: 'blue'},
+      { src: 'clothes/disco pants.png', type: 'bottom', label: 'disco'},
+      { src: 'clothes/lesbian shorts.png', type: 'bottom', label: 'lesbian'},
+      { src: 'clothes/jeans 1.png', type: 'bottom', label: 'jeans 1'},
+      { src: 'clothes/jeans 2.png', type: 'bottom', label: 'jeans 2'},
+      { src: 'clothes/little tights.png', type: 'bottom', label: 'little tights'},
+      { src: 'clothes/mini babybell underwear.png', type: 'bottom', label: 'babybell'},
+      { src: 'clothes/short shorts 1.png', type: 'bottom', label: 'shorts'},
+      { src: 'clothes/tights long.png', type: 'bottom', label: 'tights long'},
+      { src: 'clothes/wolf_pants.png', type: 'bottom', label: 'wolf pants'},
+      { src: 'clothes/wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
+      { src: 'clothes/floral pareo.png', type: 'bottom', label: 'floral pareo'},
+
+      // ── Shoes ──
+      { src: 'clothes/pointed boots.png', type: 'shoes', label: 'pointed'},
+      { src: 'clothes/chunky boots.png', type: 'shoes', label: 'chunky'},
+      { src: 'clothes/sandals.png', type: 'shoes', label: 'sandals'},
+      { src: 'clothes/sneakers 1.png', type: 'shoes', label: 'sneakers'},
+      { src: 'clothes/sneakers 2.png', type: 'shoes', label: 'sneakers'},
+      { src: 'clothes/boots with golden accents.png', type: 'shoes', label: 'golden'},
+      { src: 'clothes/pink slippers.png', type: 'shoes', label: 'pink '},
+      { src: 'clothes/wolf_shoes.png', type: 'shoes', label: 'wolf'},
+      { src: 'clothes/glitter sandals.png', type: 'shoes', label: 'glitter'},
+
+      // ── Misc ──
+      { src: 'clothes/hotdog costume.png', type: 'misc', label: ''},
+      { src: 'clothes/clown costume.png', type: 'misc', label: ''},
+      { src: 'clothes/long coat.png', type: 'misc', label: ''},
+      { src: 'clothes/tassel bag.png', type: 'misc', label: 'tassel bag'},
+      { src: 'clothes/bag with dog.png', type: 'misc', label: 'doggy bag'},
+      { src: 'clothes/gun.png', type: 'misc', label: 'gun'},
+      { src: 'clothes/wig fix.png', type: 'misc', label: 'pinky'},
+      { src: 'clothes/wolf_chest.png', type: 'misc', label: 'wolf chest'},
+      { src: 'clothes/wolf_hands.png', type: 'misc', label: 'wolf hands'},
+      { src: 'clothes/wolf_mask.png', type: 'misc', label: 'wolf mask'},
+      { src: 'clothes/wolf_tail.png', type: 'misc', label: 'wolf tail'},
+      { src: 'clothes/Metal_armband_R.png', type: 'misc', label: 'armband r'},
+      { src: 'clothes/Metal_armband_L.png', type: 'misc', label: 'armband l'},
+      { src: 'clothes/heart sunglasses.png', type: 'misc', label: 'sunglasses'},
     ];
 
        const VOICELINES = [
@@ -121,6 +126,8 @@
 
       const label = document.createElement('span');
       label.className = 'label';
+      label.textContent = cloth.label;
+
 
       item.appendChild(img);
       item.appendChild(label);
@@ -344,7 +351,7 @@
         if(voiceSound) {
           voiceSound.pause();
         }
-        document.getElementById('terry-gag').style.display = "block";
+        document.getElementById('terry-gag').src = "./sources/skase.png";
         document.getElementById('SkaseBtn').textContent = 'Mila Bottom';
         voiceIsOn = false;
 
@@ -369,7 +376,7 @@
         }
         yahooSound.volume = 1;
         yahooSound.play();
-        document.getElementById('terry-gag').style.display = "none";
+        document.getElementById('terry-gag').src = "./sources/empty.png";
         document.getElementById('SkaseBtn').textContent = 'Skase Bottom';
         voiceIsOn = true;
       }
