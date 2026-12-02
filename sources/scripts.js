@@ -110,6 +110,10 @@
       { src: 'clothes/sequin necklace.png', type: 'misc', label: 'sequin neckl'},
       { src: 'clothes/gold chain.png', type: 'misc', label: 'gold chain'},
       { src: 'clothes/crystal charm.png', type: 'misc', label: 'crytal neckl'},
+      { src: 'clothes/Blackmatte_nails.png', type: 'misc', label: 'black nails'},
+      { src: 'clothes/Green_nails.png', type: 'misc', label: 'green nails'},
+      { src: 'clothes/Purplish_nails.png', type: 'misc', label: 'prpl nails'},
+      { src: 'clothes/Red_puta.png', type: 'misc', label: 'red nails'},
       { src: 'clothes/fire.png', type: 'misc', label: 'fotiaaaa'},
     ];
 
