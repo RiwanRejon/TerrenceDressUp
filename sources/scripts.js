@@ -133,6 +133,7 @@
       'audio/voicelines/casslook.mp3',
       'audio/voicelines/awesome.mp3',
       'audio/voicelines/anthonylove.mp3',
+      'audio/voicelines/dingdongdarling.mp3',
     ];
     
     var voiceIsOn = true;
