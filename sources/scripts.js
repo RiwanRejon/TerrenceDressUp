@@ -331,19 +331,19 @@
 
       //wear random shoes
       const shoesIndex = Math.floor(Math.random() * shoesPool.length);
-      wearCloth(shoesPool[shoesIndex].src, false);
+      wearCloth('clothes/' + shoesPool[shoesIndex].src, false);
 
       //wear a random bottom
       const bottomIndex = Math.floor(Math.random() * bottomPool.length);
-      wearCloth(bottomPool[bottomIndex].src, false);
+      wearCloth('clothes/' + bottomPool[bottomIndex].src, false);
 
       //wear a random top
       const topIndex = Math.floor(Math.random() * topPool.length);
-      wearCloth(topPool[topIndex].src, false);
+      wearCloth('clothes/' + topPool[topIndex].src, false);
 
       //wear a random "face"
       const faceIndex = Math.floor(Math.random() * facePool.length);
-      wearCloth(facePool[faceIndex].src, false);
+      wearCloth('clothes/' + facePool[faceIndex].src, false);
 
       playRandomSound();
 
