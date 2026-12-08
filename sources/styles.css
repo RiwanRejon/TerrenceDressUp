@@ -209,7 +209,9 @@
       left: 0; right: 0;
       text-align: center;
       font-size: 1rem;
-      color: #a040a0;
+      color: #341a59;
+      background-color: #FFF9;
+      height: fit-content;
       text-transform: capitalize;
       pointer-events: none;
       transition: all 0.3s;
