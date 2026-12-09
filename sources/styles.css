@@ -388,7 +388,9 @@
       display: none;
     }
 
-    /* MOBILE VERSION */
+    /*==============================================================================*/
+    /* ==========================  MOBILE VERSION  ==========================*/
+    /*==============================================================================*/
 
     @media (max-width: 1250px) { 
       #banner-panel {
@@ -484,6 +486,10 @@
 
       /* Hide ads on mobile to keep the right panel lean */
       #ads-panel {
+        height: auto !important;
+      }
+
+      #ads-panel h2 {
         display: none;
       }
 
