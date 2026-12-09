@@ -471,6 +471,12 @@
         height: auto;
         aspect-ratio: 1;
       }
+      
+      .worn-item {
+          object-fit: unset;
+      }
+
+
 
       /* Right panel inner boxes: full width, no fixed size */
       #ads-panel,
@@ -484,7 +490,7 @@
         padding: 10px 6px;
       }
 
-      /* Hide ads on mobile to keep the right panel lean */
+      /*  */
       #ads-panel {
         height: auto !important;
       }
