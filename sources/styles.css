@@ -8,7 +8,7 @@
 
     body {
       background: linear-gradient(135deg, #ffe0f0 0%, #ffd6f6 50%, #d6eaff 100%);
-      min-height: 100vh;
+      min-height: 100svh;
       font-family: Arial, Helvetica, sans-serif;
       display: flex;
       flex-direction: column;
@@ -65,7 +65,7 @@
       top: 0;
       left: 0;
       width: 100vw;
-      height: 100vh;
+      height: 100svh;
       background-color: #FFF;
       z-index: 99;
       display: flex;
@@ -402,7 +402,7 @@
         position: relative;
         justify-content: center;
         padding: 0;
-        height: 100vh;
+        height: 100svh;
         overflow: hidden;
       }
 
@@ -411,7 +411,7 @@
         top: 0;
         left: 0;
         width: 100vw;
-        height: 100vh;
+        height: 100svh;
         border-radius: 0;
         border: none;
         box-shadow: none;
@@ -425,7 +425,7 @@
         display: flex;
         position: fixed;
         top: 0;
-        height: 100vh;
+        height: 100svh;
         width: 25vw;
         min-width: 160px;
         border-radius: 0;
@@ -461,7 +461,7 @@
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 8px;
-        max-height: calc(100vh - 160px);
+        max-height: 100svh;
         overflow-y: scroll;
         padding: 6px;
       }
