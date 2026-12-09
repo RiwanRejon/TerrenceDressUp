@@ -147,13 +147,12 @@
     const terrence    = document.getElementById('terrence');
     const panel       = document.getElementById('wardrobe-grid');
     const ghost       = document.getElementById('drag-ghost');
-    const resetBtn    = document.getElementById('resetBtn');
 
     // ─── Size the stage ──────────────────────────────────────────────────────
     // terrence.style.width  = CHARACTER_WIDTH  + 'px';
     // terrence.style.height = CHARACTER_HEIGHT + 'px';
-    stage.style.width     = CHARACTER_WIDTH  + 'px';
-    stage.style.height    = CHARACTER_HEIGHT + 'px';
+    // stage.style.width     = CHARACTER_WIDTH  + 'px';
+    // stage.style.height    = CHARACTER_HEIGHT + 'px';
 
     // ─── Build wardrobe ──────────────────────────────────────────────────────
     CLOTHES.forEach(cloth => {
@@ -501,6 +500,17 @@
         document.querySelectorAll('.bg-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
       });
+    });
+
+    // ── Mobile panel toggles ───────────────────────────────────────────────────
+    document.getElementById('mobile-left-toggle').addEventListener('click', () => {
+      document.getElementById('clothes-panel').classList.toggle('open');
+      document.getElementById('mobile-left-toggle').classList.toggle('open');
+    });
+
+    document.getElementById('mobile-right-toggle').addEventListener('click', () => {
+      document.getElementById('right-panel').classList.toggle('open');
+      document.getElementById('mobile-right-toggle').classList.toggle('open');
     });
 
 //========================= Export Image Script ======================

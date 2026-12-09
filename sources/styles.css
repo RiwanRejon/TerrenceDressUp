@@ -67,7 +67,7 @@
       width: 100vw;
       height: 100vh;
       background-color: #FFF;
-      z-index: 9;
+      z-index: 99;
       display: flex;
       justify-content: center;
       cursor: pointer;
@@ -378,6 +378,15 @@
       filter: drop-shadow(0 4px 10px rgba(180,60,160,0.5));
     }
 
+    #stage {
+        height: 804px;
+        width: 398px;
+      }
+
+        /* Hide toggle buttons on desktop */
+    .mobile-panel-toggle {
+      display: none;
+    }
 
     /* MOBILE VERSION */
 
@@ -386,38 +395,124 @@
         display: none;
       }
 
+      /* Stage fills the whole screen as a background layer */
       #game-area {
-      justify-content: flex-start;
+        position: relative;
+        justify-content: center;
+        padding: 0;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      #stage {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+        overflow: hidden;
+        z-index: 0;
+      }
+
+      /* Both panels slide in as overlays from their respective sides */
+      #clothes-panel,
+      #right-panel {
+        display: flex;
+        position: fixed;
+        top: 0;
+        height: 100vh;
+        width: 25vw;
+        min-width: 160px;
+        border-radius: 0;
+        z-index: 10;
+        overflow-y: auto;
+        transition: transform 0.3s ease;
+        background: rgba(255,255,255,0.92);
+      }
+
+      #clothes-panel {
+        left: 0;
+        transform: translateX(-100%);
+        border-right: 3px solid #f4a0d8;
+      }
+
+      #clothes-panel.open {
+        transform: translateX(0);
+      }
+
+      #right-panel {
+        right: 0;
+        transform: translateX(100%);
+        border-left: 3px solid #f4a0d8;
+      }
+
+      #right-panel.open {
+        transform: translateX(0);
+      }
+
+      /* Wardrobe grid adapts to the narrow panel */
+      #wardrobe-grid {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        max-height: calc(100vh - 160px);
+        overflow-y: scroll;
+        padding: 6px;
+      }
+
+      .clothes-item {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+      }
+
+      /* Right panel inner boxes: full width, no fixed size */
+      #ads-panel,
+      .button-panel {
+        width: 100%;
+      }
+
+      .coolbtn {
+        width: 100%;
+        font-size: 1rem;
+        padding: 10px 6px;
+      }
+
+      /* Hide ads on mobile to keep the right panel lean */
+      #ads-panel {
+        display: none;
+      }
+
+      /* Toggle arrow buttons – fixed on screen edges */
+      .mobile-panel-toggle {
+        display: flex;
+        position: fixed;
+        top: 12px;
+        z-index: 20;
+        background: rgba(255,255,255,0.85);
+        border: 2.5px solid #f4a0d8;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        font-size: 1.6rem;
+        line-height: 1;
+        color: #c040a0;
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 8px rgba(200,80,180,0.3);
+        transition: transform 0.3s ease;
+      }
+
+      .left-toggle  { left: 8px; }
+      .right-toggle { right: 8px; }
+
+      /* Flip the arrow direction when the panel is open */
+      .left-toggle.open  { transform: rotate(180deg); }
+      .right-toggle.open { transform: rotate(180deg); }
     }
 
-    #wardrobe-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 11vw);
-    gap: 8px;
-    max-height: 687px;
-    overflow-y: scroll;
-    padding: 10px;
-    scrollbar-color: #c040a0 #f9d6f4;
-    scrollbar-width: thin;
-}
-
-.clothes-item {
-    width: 10vw;
-    height: 10vw;
-}
-
-#clothes-panel {
-    background: rgba(255, 255, 255, 0.55);
-    border: 3px solid #f4a0d8;
-    border-radius: 20px;
-    padding: 16px 12px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    box-shadow: 0 4px 18px rgba(200, 100, 180, 0.18);
-    flex-shrink: 0;
-    width: 50vw;
-}
-
-    }
