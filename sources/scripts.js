@@ -48,15 +48,18 @@
       { src: 'lesbian shorts.png', type: 'bottom', label: 'lesbian'},
       { src: 'jeans 1.png', type: 'bottom', label: 'jeans 1'},
       { src: 'jeans 2.png', type: 'bottom', label: 'jeans 2'},
-      { src: 'little tights.png', type: 'bottom', label: 'little tights'},
       { src: 'mini babybell underwear.png', type: 'bottom', label: 'babybell'},
       { src: 'short shorts 1.png', type: 'bottom', label: 'shorts'},
+      { src: 'little tights.png', type: 'bottom', label: 'little tights'},
       { src: 'tights long.png', type: 'bottom', label: 'tights long'},
+      { src: 'white tights.png', type: 'bottom', label: 'wyt tights'},
       { src: 'wolf_pants.png', type: 'bottom', label: 'wolf pants'},
       { src: 'wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
       { src: 'Maid skirt.png', type: 'bottom', label: 'maid'},
       { src: 'floral pareo.png', type: 'bottom', label: 'floral pareo'},
       { src: 'Widow pants.png', type: 'bottom', label: 'wm pants'},
+      { src: 'pants with sash.png', type: 'bottom', label: 'sash pant'},
+      
 
       // ── Shoes ──
       { src: 'pointed boots.png', type: 'shoes', label: 'pointed'},
@@ -84,6 +87,7 @@
       { src: 'Eyes meth.png', type: 'face', label: 'meth eyes'},
       { src: 'Crying mascara.png', type: 'face', label: 'mascara'},
       { src: 'Glam makeup.png', type: 'face', label: 'glam m.u'},
+      { src: 'spa day face.png', type: 'face', label: 'spa'},
       { src: 'blood.png', type: 'face', label: 'wtf?! m.u'},
       { src: 'Fangs.png', type: 'face', label: 'fangs'},
       
