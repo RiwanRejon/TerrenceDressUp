@@ -72,8 +72,9 @@
       { src: 'wolf_shoes.png', type: 'shoes', label: 'wolf'},
       { src: 'glitter sandals.png', type: 'shoes', label: 'glitter'},
       { src: 'thigh-high boots.png', type: 'shoes', label: 'thigh high'},
-      { src: 'Maid stockings.png', type: 'shoes', label: 'stockings'},
-
+      { src: 'Maid stockings.png', type: 'shoes', label: 'wyt stock.'},
+      { src: 'kitty stockings.png', type: 'shoes', label: 'kitty stock.'},
+      
       // ── Face ──
       { src: 'wig fix.png', type: 'face', label: ''},
       { src: 'Hair black.png', type: 'face', label: ''},
