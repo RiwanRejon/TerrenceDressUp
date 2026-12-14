@@ -20,10 +20,14 @@
     
     const CLOTHES = [
       // ── Tops ──
+      /** Shirts*/
       { src: 'shirt and vest.png', type: 'top', label: 'vest'},
       { src: 'shirt and vest 2.png', type: 'top', label: 'vest 2'},
+      { src: 'sbc shirt.png', type: 'top', label: 'vest 2'},
+      /*Tshirts*/
       { src: 'tshirt 1.png', type: 'top', label: 'tshirt 1'},
       { src: 'tshirt 2.png', type: 'top', label: 'tshirt 2'},
+      { src: 'barbie shirt.png', type: 'top', label: 'barbie'},
       { src: 'sunset shirt.png', type: 'top', label: 'sunset'},
       { src: 'glass shirt.png', type: 'top', label: 'glass'},
       { src: 'simple tank top.png', type: 'top', label: 'simple tank'},
@@ -41,13 +45,16 @@
       { src: 'sleeveless turtleneck black.png', type: 'top', label: 'ttneck'},
       { src: 'sleeveless turtleneck green.png', type: 'top', label: 'ttneck'},
       { src: 'sleeveless turtleneck white.png', type: 'top', label: 'ttneck'},
+      
 
       // ── Bottoms ──
       { src: 'Blue trousers.png', type: 'bottom', label: 'blue'},
       { src: 'disco pants.png', type: 'bottom', label: 'disco'},
       { src: 'lesbian shorts.png', type: 'bottom', label: 'lesbian'},
+      /**Jeans */
       { src: 'jeans 1.png', type: 'bottom', label: 'jeans 1'},
       { src: 'jeans 2.png', type: 'bottom', label: 'jeans 2'},
+      { src: 'y2k jeans.png', type: 'bottom', label: 'jeans 3'},
       { src: 'mini babybell underwear.png', type: 'bottom', label: 'babybell'},
       { src: 'short shorts 1.png', type: 'bottom', label: 'shorts'},
       { src: 'little tights.png', type: 'bottom', label: 'little tights'},
@@ -76,6 +83,7 @@
       { src: 'kitty stockings.png', type: 'shoes', label: 'kitty stock.'},
       
       // ── Face ──
+      /** Hair */
       { src: 'wig fix.png', type: 'face', label: ''},
       { src: 'Hair black.png', type: 'face', label: ''},
       { src: 'Hair blue.png', type: 'face', label: ''},
@@ -83,12 +91,16 @@
       { src: 'Hair pink.png', type: 'face', label: ''},
       { src: 'Hair purple.png', type: 'face', label: ''},
       { src: 'Hair red.png', type: 'face', label: ''},
+      /*Other*/
       { src: 'heart sunglasses.png', type: 'face', label: 'sunglasses'},
+      /*Eyes*/
       { src: 'Eyes reptilian.png', type: 'face', label: 'reptile eyes'},
       { src: 'Eyes meth.png', type: 'face', label: 'meth eyes'},
+      /*Make up*/
       { src: 'Crying mascara.png', type: 'face', label: 'mascara'},
       { src: 'Glam makeup.png', type: 'face', label: 'glam m.u'},
       { src: 'spa day face.png', type: 'face', label: 'spa'},
+      { src: 'Pink_makeup.png', type: 'face', label: 'pink mu'},
       { src: 'blood.png', type: 'face', label: 'wtf?! m.u'},
       { src: 'Fangs.png', type: 'face', label: 'fangs'},
       
@@ -111,15 +123,24 @@
       { src: 'Metal_armband_R.png', type: 'misc', label: 'armband r'},
       { src: 'Metal_armband_L.png', type: 'misc', label: 'armband l'},
       { src: 'boa.png', type: 'misc', label: 'boa'},
+      /* Bracelet - Earrings*/
+      { src: 'flower earring R.png', type: 'misc', label: 'earring'},
+      { src: 'jade earring R.png', type: 'misc', label: 'earring'},
+      { src: 'golden bracelets L.png', type: 'misc', label: 'bracelet'},
+      { src: 'golden bracelets R.png', type: 'misc', label: 'bracelet'},
+      { src: 'nose ring.png', type: 'misc', label: 'nose ring'},
+      /* Necklace */
       { src: 'necklaces.png', type: 'misc', label: 'necklaces'},
       { src: 'sequin necklace.png', type: 'misc', label: 'sequin neckl'},
       { src: 'gold chain.png', type: 'misc', label: 'gold chain'},
       { src: 'crystal charm.png', type: 'misc', label: 'crytal neckl'},
+      /* Nails */
       { src: 'Blackmatte_nails.png', type: 'misc', label: 'black nails'},
       { src: 'Green_nails.png', type: 'misc', label: 'green nails'},
       { src: 'Purplish_nails.png', type: 'misc', label: 'prpl nails'},
       { src: 'Red_puta.png', type: 'misc', label: 'red nails'},
       { src: 'fire.png', type: 'misc', label: 'fotiaaaa'},
+      { src: 'neck bow.png', type: 'misc', label: ''},
     ];
 
        const VOICELINES = [
