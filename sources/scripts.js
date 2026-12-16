@@ -19,11 +19,11 @@
     ]
     
     const CLOTHES = [
-      // ── Tops ──
+      // ────────────────── Tops ──────────────────
       /** Shirts*/
       { src: 'shirt and vest.png', type: 'top', label: 'vest'},
       { src: 'shirt and vest 2.png', type: 'top', label: 'vest 2'},
-      { src: 'sbc shirt.png', type: 'top', label: 'vest 2'},
+      { src: 'sbc shirt.png', type: 'top', label: 'sbc shirt'},
       /*Tshirts*/
       { src: 'tshirt 1.png', type: 'top', label: 'tshirt 1'},
       { src: 'tshirt 2.png', type: 'top', label: 'tshirt 2'},
@@ -47,7 +47,7 @@
       { src: 'sleeveless turtleneck white.png', type: 'top', label: 'ttneck'},
       
 
-      // ── Bottoms ──
+      // ────────────────── Bottoms ──────────────────
       { src: 'Blue trousers.png', type: 'bottom', label: 'blue'},
       { src: 'disco pants.png', type: 'bottom', label: 'disco'},
       { src: 'lesbian shorts.png', type: 'bottom', label: 'lesbian'},
@@ -59,7 +59,7 @@
       { src: 'short shorts 1.png', type: 'bottom', label: 'shorts'},
       { src: 'little tights.png', type: 'bottom', label: 'little tights'},
       { src: 'tights long.png', type: 'bottom', label: 'tights long'},
-      { src: 'white tights.png', type: 'bottom', label: 'wyt tights'},
+      
       { src: 'wolf_pants.png', type: 'bottom', label: 'wolf pants'},
       { src: 'wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
       { src: 'Maid skirt.png', type: 'bottom', label: 'maid'},
@@ -68,7 +68,7 @@
       { src: 'pants with sash.png', type: 'bottom', label: 'sash pant'},
       
 
-      // ── Shoes ──
+      // ──────────────── Shoes ────────────────
       { src: 'pointed boots.png', type: 'shoes', label: 'pointed'},
       { src: 'chunky boots.png', type: 'shoes', label: 'chunky'},
       { src: 'sandals.png', type: 'shoes', label: 'sandals'},
@@ -78,11 +78,16 @@
       { src: 'pink slippers.png', type: 'shoes', label: 'pink '},
       { src: 'wolf_shoes.png', type: 'shoes', label: 'wolf'},
       { src: 'glitter sandals.png', type: 'shoes', label: 'glitter'},
+      { src: 'crocs.png', type: 'shoes', label: 'crocs'},
+      { src: 'uggs.png', type: 'shoes', label: 'uggs'},
+      { src: 'zip boots.png', type: 'shoes', label: 'zip boots'},
+      /*Tights*/
       { src: 'thigh-high boots.png', type: 'shoes', label: 'thigh high'},
       { src: 'Maid stockings.png', type: 'shoes', label: 'wyt stock.'},
       { src: 'kitty stockings.png', type: 'shoes', label: 'kitty stock.'},
+      { src: 'white tights.png', type: 'shoes', label: 'wyt tights'},
       
-      // ── Face ──
+      // ──────────────── Face ────────────────
       /** Hair */
       { src: 'wig fix.png', type: 'face', label: ''},
       { src: 'Hair black.png', type: 'face', label: ''},
