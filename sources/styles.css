@@ -2,6 +2,7 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      cursor:url('./cursor_default.png'), default;
     }
 
     
@@ -70,7 +71,7 @@
       z-index: 99;
       display: flex;
       justify-content: center;
-      cursor: pointer;
+      cursor:url('./cursor_pointer.png'), pointer;
     }
 
     #splash-animation {
@@ -136,7 +137,7 @@
       font-family: inherit;
       font-size: 1rem;
       font-weight: bold;
-      cursor: pointer;
+      cursor:url('./cursor_pointer.png'), pointer;
       transition: background 0.15s, color 0.15s, border-color 0.15s;
     }
 
@@ -182,7 +183,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      cursor: grab;
+      cursor:url('./cursor_grab.png'), grab;
       transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
       position: relative;
       /* overflow: hidden; */
@@ -229,7 +230,7 @@
 
     .clothes-item.dragging {
       opacity: 0.4;
-      cursor: grabbing;
+      cursor:url('./cursor_grabbing.png'), grabbing;
     }
 
     /* ── Character stage ───────────────────────────── */
@@ -330,7 +331,7 @@
       font-family: inherit;
       font-size: 1.3rem;
       font-weight: bold;
-      cursor: pointer;
+      cursor:url('./cursor_pointer.png'), pointer;
       box-shadow: 0 4px 14px rgba(192,64,160,0.35);
       transition: transform 0.12s, box-shadow 0.12s;
     }
@@ -513,7 +514,7 @@
         font-size: 1.6rem;
         line-height: 1;
         color: #c040a0;
-        cursor: pointer;
+        cursor:url('./cursor_pointer.png'), pointer;
         align-items: center;
         justify-content: center;
         box-shadow: 0 2px 8px rgba(200,80,180,0.3);
@@ -528,3 +529,13 @@
       .right-toggle.open { transform: rotate(180deg); }
     }
 
+
+    /* Cursor glitter overlay */
+    #glitter-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 10000;
+    }

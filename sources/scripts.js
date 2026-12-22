@@ -24,6 +24,11 @@
       { src: 'shirt and vest.png', type: 'top', label: 'vest'},
       { src: 'shirt and vest 2.png', type: 'top', label: 'vest 2'},
       { src: 'sbc shirt.png', type: 'top', label: 'sbc shirt'},
+      { src: 'hirugarushirt.png', type: 'top', label: ''},
+      { src: 'hirugarujacket.png', type: 'top', label: ''},
+      { src: 'meshtop.png', type: 'top', label: ''},
+      { src: 'meshtop.png', type: 'top', label: ''},
+      { src: 'xmas sweater.png', type: 'top', label: ''},
       /*Tshirts*/
       { src: 'tshirt 1.png', type: 'top', label: 'tshirt 1'},
       { src: 'tshirt 2.png', type: 'top', label: 'tshirt 2'},
@@ -59,7 +64,12 @@
       { src: 'short shorts 1.png', type: 'bottom', label: 'shorts'},
       { src: 'little tights.png', type: 'bottom', label: 'little tights'},
       { src: 'tights long.png', type: 'bottom', label: 'tights long'},
+      { src: 'galaxy leggings.png', type: 'bottom', label: ''},
+      { src: 'rainbow leggings.png', type: 'bottom', label: ''},
+      { src: 'leopard leggings.png', type: 'bottom', label: ''},
+      { src: 'booty shorts.png', type: 'bottom', label: ''},
       
+      { src: 'hirugarupants.png', type: 'bottom', label: ''},
       { src: 'wolf_pants.png', type: 'bottom', label: 'wolf pants'},
       { src: 'wolf_underwear.png', type: 'bottom', label: 'wolf underw'},
       { src: 'Maid skirt.png', type: 'bottom', label: 'maid'},
@@ -96,21 +106,28 @@
       { src: 'Hair pink.png', type: 'face', label: ''},
       { src: 'Hair purple.png', type: 'face', label: ''},
       { src: 'Hair red.png', type: 'face', label: ''},
-      /*Other*/
+      { src: 'longhair.png', type: 'face', label: ''},
+      
+      /*Glasses*/ /*Eyes*/
       { src: 'heart sunglasses.png', type: 'face', label: 'sunglasses'},
-      /*Eyes*/
+      { src: 'glasses.png', type: 'face', label: ''},
       { src: 'Eyes reptilian.png', type: 'face', label: 'reptile eyes'},
       { src: 'Eyes meth.png', type: 'face', label: 'meth eyes'},
+
       /*Make up*/
       { src: 'Crying mascara.png', type: 'face', label: 'mascara'},
+      { src: 'instagramfilter.png', type: 'face', label: ''},
       { src: 'Glam makeup.png', type: 'face', label: 'glam m.u'},
       { src: 'spa day face.png', type: 'face', label: 'spa'},
       { src: 'Pink_makeup.png', type: 'face', label: 'pink mu'},
       { src: 'blood.png', type: 'face', label: 'wtf?! m.u'},
       { src: 'Fangs.png', type: 'face', label: 'fangs'},
+      { src: 'clownnosesingle.png', type: 'face', label: ''},
+      { src: 'cocacola.png', type: 'face', label: ''},
+      { src: 'smokeyeye.png', type: 'face', label: ''},
       
 
-      // ── Misc ──
+      // ────────────────── Misc ──────────────────
       { src: 'hotdog costume.png', type: 'misc', label: ''},
       { src: 'clown costume.png', type: 'misc', label: ''},
       { src: 'long coat.png', type: 'misc', label: ''},
@@ -144,8 +161,11 @@
       { src: 'Green_nails.png', type: 'misc', label: 'green nails'},
       { src: 'Purplish_nails.png', type: 'misc', label: 'prpl nails'},
       { src: 'Red_puta.png', type: 'misc', label: 'red nails'},
+      /**Others */
       { src: 'fire.png', type: 'misc', label: 'fotiaaaa'},
+      { src: 'heart choker.png', type: 'misc', label: ''},
       { src: 'neck bow.png', type: 'misc', label: ''},
+      { src: 'sporkles.png', type: 'misc', label: ''},
     ];
 
        const VOICELINES = [
@@ -610,3 +630,115 @@ async function exportStackedPngs(containerSelector, filename = 'merged-image.png
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }, 'image/png');
 }
+
+// ===== Cursor glitter =====
+(() => {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const LIFETIME = 1000;   // ms each sparkle lives
+  const SPACING = 9;       // px of cursor travel per sparkle
+  const MAX_PER_MOVE = 12; // cap for very fast moves
+  const GRAVITY = 160;     // px/s²
+  const COLORS = ['#ff4fb8', '#ff9ee0', '#ffd1f0', '#d58bff', '#ffe27a', '#ffffff'];
+
+  const canvas = document.createElement('canvas');
+  canvas.id = 'glitter-canvas';
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext('2d');
+
+  let sparkles = [];
+  let last = null;
+  let travelled = 0;
+  let running = false;
+  let prevTime = 0;
+
+  function resize() {
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function spawn(x, y) {
+    sparkles.push({
+      x: x + (Math.random() - 0.5) * 14,
+      y: y + (Math.random() - 0.5) * 14,
+      vx: (Math.random() - 0.5) * 50,
+      vy: Math.random() * 40,
+      size: 3 + Math.random() * 5,
+      angle: Math.random() * Math.PI,
+      spin: (Math.random() - 0.5) * 6,
+      twinkle: Math.random() * Math.PI * 2,
+      color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      born: performance.now(),
+    });
+  }
+
+  // Four-pointed star
+  function drawSparkle(s, age) {
+    const fade = 1 - age / LIFETIME;
+    const r = s.size * (0.5 + 0.5 * fade);
+    ctx.save();
+    ctx.translate(s.x, s.y);
+    ctx.rotate(s.angle);
+    ctx.globalAlpha = fade * (0.7 + 0.3 * Math.sin(s.twinkle + age / 50));
+    ctx.fillStyle = s.color;
+    ctx.shadowColor = '#ff4fb8';
+    ctx.shadowBlur = 4;
+    ctx.beginPath();
+    ctx.moveTo(0, -r);
+    ctx.quadraticCurveTo(0, 0, r, 0);
+    ctx.quadraticCurveTo(0, 0, 0, r);
+    ctx.quadraticCurveTo(0, 0, -r, 0);
+    ctx.quadraticCurveTo(0, 0, 0, -r);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function frame() {
+    const now = performance.now();
+    const dt = Math.min((now - prevTime) / 1000, 0.05);
+    prevTime = now;
+
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    sparkles = sparkles.filter(s => now - s.born < LIFETIME);
+    for (const s of sparkles) {
+      s.vy += GRAVITY * dt;
+      s.x += s.vx * dt;
+      s.y += s.vy * dt;
+      s.angle += s.spin * dt;
+      drawSparkle(s, now - s.born);
+    }
+
+    // Stop animating once all the glitter is gone
+    running = sparkles.length > 0;
+    if (running) requestAnimationFrame(frame);
+  }
+
+  document.addEventListener('pointermove', (e) => {
+    if (e.pointerType === 'touch') return;
+    const x = e.clientX, y = e.clientY;
+    if (last) {
+      const dx = x - last.x, dy = y - last.y;
+      travelled += Math.hypot(dx, dy);
+      const count = Math.min(Math.floor(travelled / SPACING), MAX_PER_MOVE);
+      travelled %= SPACING;
+      // Spread along the path so fast moves leave a continuous trail
+      for (let i = 1; i <= count; i++) {
+        spawn(last.x + dx * i / count, last.y + dy * i / count);
+      }
+    }
+    last = { x, y };
+
+    if (!running && sparkles.length) {
+      running = true;
+      prevTime = performance.now();
+      requestAnimationFrame(frame);
+    }
+  });
+
+  // Avoid a streak across the page when the cursor leaves and re-enters
+  document.documentElement.addEventListener('mouseleave', () => { last = null; });
+})();
